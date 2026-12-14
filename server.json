@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/pefin_mercado_financeiro-mcp",
+  "title": "Indicadores de Crédito no Mercado Financeiro",
+  "description": "Credit indicators for a person or company in the financial market, modeled from the Central Bank cre",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/pefin_mercado_financeiro-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_pefin_mercado_financeiro"
+    }
+  ]
+}
